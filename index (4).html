@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A letter for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- Envelope intro -->
+  <section class="intro" id="intro">
+    <p class="intro-note">for you, open it slowly</p>
+    <button class="envelope" id="envelope" aria-label="Open the letter">
+      <span class="env-back"></span>
+      <span class="env-flap"></span>
+      <span class="env-front"></span>
+      <span class="seal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-5-4-8-7-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 4-3 7-8 11z"/></svg>
+      </span>
+    </button>
+    <p class="intro-hint">tap the seal</p>
+  </section>
+
+  <!-- Letter -->
+  <main class="letter" id="letter" hidden>
+    <article class="paper">
+      <p class="greeting">Hey, Good morning!</p>
+
+      <p>i know you need space so i wont overwhelm you with my energy, i was wrong kagabi when i kept on messaging you kahit drained ka. But this message is not about that but its more of an appreciation message.</p>
+
+      <p>Despite the thorns you've shown me, the sides ive seen, i never saw those things as bad things but i saw a lady who was mistreated and downplayed by the environment she was in, maybe if you were in a different place; just maybe you're able to shine bright, and bloom more beautifully. I am not saying that you are not beautiful as you are now, you are truly beautiful not just physically but also your heart.</p>
+
+      <p>After learning about you just a bit more kanina, i found out how cruel it was for you be yourself in a place filled with malice and gossip. You don't deserve it, you're worth is more than what you and my eyes can see. You can go far beyond what you are now, not because maganda ka lang but because you're genuinely beautiful with your heart. I rarely see a person genuine.</p>
+
+      <p>Your crashouts are might make you anxious of how it might've hurt me, of how it might affect me but rather than that, i just see more reason for me to hug you and hold you closer. <em class="highlight">In a world filled with cruelty, let me be one of the place that is kind.</em></p>
+
+      <p>You are flawed, we are made to be beautifully flawed, and that's what makes us human but what makes us a person is the capability to move forward and learn from where we went wrong, in any way i admire your way of seeing life.</p>
+
+      <p>You don't have to reply to this right away, and you don't have to be okay for my sake. Take all the space you need. I'm not asking for anything back, i just wanted you to know that somebody sees you, thorns and all, and chose to stay kind.</p>
+
+      <p>Whatever kind of day you're having, sana gumaan kahit konti. You deserve to be heard, you deserve softness, and you deserve to bloom at your own pace. Walang nagmamadali.</p>
+
+      <p>Take care of yourself today, okay? Eat well, rest well, and remember that you are far more than what that place made you feel.</p>
+
+      <p class="sign">always here,<br>Jae</p>
+    </article>
+  </main>
+
+  <!-- Music -->
+  <button class="music" id="music" aria-pressed="false" aria-label="Play song" hidden>
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music-label" id="musicLabel">play our song</span>
+  </button>
+
+  <!--
+    SONG: put your file next to this page (e.g. song.mp3) and change the src below.
+    Prefer YouTube/Spotify? Remove this <audio> and paste your embed iframe inside .music-embed in style.css's place.
+  -->
+  <audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
